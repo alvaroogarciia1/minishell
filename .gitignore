@@ -1,0 +1,5 @@
+msh
+*.o
+y.tab.*
+lex.yy.c
+.vscode/
